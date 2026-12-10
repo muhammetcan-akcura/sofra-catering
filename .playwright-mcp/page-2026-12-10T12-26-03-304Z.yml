@@ -1,0 +1,222 @@
+- generic [active] [ref=f13e1]:
+  - navigation [ref=f13e2]:
+    - generic [ref=f13e3]:
+      - link "Ana sayfa" [ref=f13e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f13e7]:
+          - text: Sofra
+          - emphasis [ref=f13e8]: Catering
+      - generic [ref=f13e9]:
+        - link "Biz" [ref=f13e10] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Kurumsal" [ref=f13e11] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Davetler" [ref=f13e12] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+        - link "Menü ve fiyat" [ref=f13e13] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Beylikdüzü" [ref=f13e14] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Yazılar" [ref=f13e15] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=f13e16] [cursor=pointer]:
+          - /url: /iletisim/
+      - link "Teklif al Teklif al" [ref=f13e17] [cursor=pointer]:
+        - /url: "#teklif"
+        - generic [ref=f13e18]:
+          - generic [ref=f13e19]: Teklif al
+          - text: Teklif al
+  - banner [ref=f13e23]:
+    - img "Catering iletişim ve teklif alma" [ref=f13e24]
+    - generic [ref=f13e26]:
+      - navigation "İçerik haritası" [ref=f13e27]:
+        - link "Ana sayfa" [ref=f13e29] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f13e30]:
+          - generic [aria-hidden] [ref=f13e31]: /
+          - generic [ref=f13e32]: İletişim
+      - heading "İletişim ve hızlı teklif" [level=1] [ref=f13e33]
+      - paragraph [ref=f13e34]: Kişi sayısını ve hizmeti yazın, proje sorumlumuz aynı gün içinde dönüş yapsın.
+      - generic [ref=f13e35]:
+        - link "Formu doldur Formu doldur" [ref=f13e36] [cursor=pointer]:
+          - /url: "#teklif"
+          - generic [ref=f13e37]:
+            - generic [ref=f13e38]: Formu doldur
+            - text: Formu doldur
+        - link "Beylikdüzü merkezimiz Beylikdüzü merkezimiz" [ref=f13e42] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+          - generic [ref=f13e43]:
+            - generic [ref=f13e44]: Beylikdüzü merkezimiz
+            - text: Beylikdüzü merkezimiz
+  - main [ref=f13e45]:
+    - generic [ref=f13e47]:
+      - generic [ref=f13e48]:
+        - heading "Merkez mutfak ve harita konumu" [level=2] [ref=f13e49]
+        - paragraph [ref=f13e51]: Tadım ve mutfak ziyareti için randevu alabilir, hafta içi ve cumartesi 08.00 – 19.00 arası doğrudan ziyaret edebilirsiniz.
+      - generic [ref=f13e52]:
+        - generic [ref=f13e53]:
+          - heading "Sofra Catering" [level=3] [ref=f13e54]
+          - paragraph [ref=f13e55]:
+            - strong [ref=f13e56]: "Adres:"
+            - text: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12, 34520 Beylikdüzü / İstanbul"
+          - paragraph [ref=f13e57]:
+            - strong [ref=f13e58]: "Telefon:"
+            - text: 0555 555 55 55
+          - paragraph [ref=f13e59]:
+            - strong [ref=f13e60]: "E-posta:"
+            - text: teklif@sofracatering.com
+          - paragraph [ref=f13e61]:
+            - strong [ref=f13e62]: "Hizmet bölgesi:"
+            - text: Beylikdüzü, Esenyurt, Büyükçekmece, Avcılar, Başakşehir, İstanbul, Kocaeli, Tekirdağ
+          - generic [ref=f13e63]:
+            - link "Google Harita'da aç Google Harita'da aç" [ref=f13e64] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=41.0048,28.6416
+              - generic [ref=f13e65]:
+                - generic [ref=f13e66]: Google Harita'da aç
+                - text: Google Harita'da aç
+            - link "Fiyat hesapla Fiyat hesapla" [ref=f13e70] [cursor=pointer]:
+              - /url: /menuler-ve-fiyatlar/
+              - generic [ref=f13e71]:
+                - generic [ref=f13e72]: Fiyat hesapla
+                - text: Fiyat hesapla
+        - iframe [ref=f13e73]:
+          - generic [ref=f14e2]:
+            - generic:
+              - region "Harita" [ref=f14e3]
+              - button "Harita imleci" [ref=f14e4]
+            - generic:
+              - generic [ref=f14e8]:
+                - button "Yakınlaştır" [ref=f14e9] [cursor=pointer]
+                - button "Uzaklaştır" [ref=f14e11] [cursor=pointer]
+              - group [ref=f14e13]:
+                - generic [ref=f14e14]:
+                  - text: ©
+                  - link "OpenStreetMap'e katkıda bulunanlar" [ref=f14e15] [cursor=pointer]:
+                    - /url: /copyright
+                  - text: ♥️
+                  - link "Bağış Yapın" [ref=f14e16] [cursor=pointer]:
+                    - /url: https://supporting.openstreetmap.org
+                  - text: .
+                  - link "Web sitesi ve API koşulları" [ref=f14e17] [cursor=pointer]:
+                    - /url: https://wiki.osmfoundation.org/wiki/Terms_of_Use
+    - generic [ref=f13e74]:
+      - img "Catering davet ve yemek servisi hazırlığı" [ref=f13e75]
+      - generic [ref=f13e76]:
+        - generic [ref=f13e77]:
+          - heading "Kişi sayısını yazın, fiyatı yarın öğlene kadar gönderelim" [level=2] [ref=f13e78]
+          - paragraph [ref=f13e79]: Formu doldurduktan sonra proje sorumlumuz sizi arar. Acelesi olan doğrudan arayabilir ya da WhatsApp'tan yazabilir.
+          - generic [ref=f13e80]:
+            - generic [ref=f13e81]:
+              - generic [ref=f13e82]: Telefon
+              - generic [ref=f13e83]: 0555 555 55 55
+            - generic [ref=f13e84]:
+              - generic [ref=f13e85]: E-posta
+              - generic [ref=f13e86]: teklif@sofracatering.com
+            - generic [ref=f13e87]:
+              - generic [ref=f13e88]: Mutfak
+              - generic [ref=f13e89]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12, İstanbul"
+            - generic [ref=f13e90]:
+              - generic [ref=f13e91]: Saatler
+              - generic [ref=f13e92]: Pazartesi – Cumartesi, 08.00 – 19.00
+        - generic [ref=f13e93]:
+          - generic [ref=f13e94]:
+            - generic [ref=f13e95]: Ad soyad *
+            - textbox "Ad soyad *" [ref=f13e96]
+          - generic [ref=f13e97]:
+            - generic [ref=f13e98]: Firma / kurum
+            - textbox "Firma / kurum" [ref=f13e99]
+          - generic [ref=f13e100]:
+            - generic [ref=f13e101]: Telefon *
+            - textbox "Telefon *" [ref=f13e102]:
+              - /placeholder: 05xx xxx xx xx
+          - generic [ref=f13e103]:
+            - generic [ref=f13e104]: E-posta
+            - textbox "E-posta" [ref=f13e105]
+          - generic [ref=f13e106]:
+            - generic [ref=f13e107]: Hizmet *
+            - combobox "Hizmet *" [ref=f13e108]:
+              - option "Seçin" [selected]
+              - option "Kurumsal günlük yemek"
+              - option "Düğün / nişan"
+              - option "Toplantı / kokteyl"
+              - option "Okul / yurt yemeği"
+              - option "Hastane / diyet menü"
+              - option "Şantiye / saha yemeği"
+              - option "Diğer"
+          - generic [ref=f13e109]:
+            - generic [ref=f13e110]: Başlangıç ya da etkinlik tarihi *
+            - textbox "Başlangıç ya da etkinlik tarihi *" [ref=f13e111]
+          - generic [ref=f13e112]:
+            - generic [ref=f13e113]: Kişi sayısı *
+            - spinbutton "Kişi sayısı *" [ref=f13e114]: "150"
+          - generic [ref=f13e115]:
+            - generic [ref=f13e116]: Paket
+            - combobox "Paket" [ref=f13e117]:
+              - option "Henüz karar vermedim" [selected]
+              - option "Kurumsal · Ekonomik tabldot"
+              - option "Kurumsal · Standart tabldot"
+              - option "Kurumsal · Yönetici menüsü"
+              - option "Düğün · Klasik menü"
+              - option "Düğün · Açık büfe"
+              - option "Düğün · Gala"
+              - option "Toplantı · Kahve arası"
+              - option "Toplantı · Ayakta kokteyl"
+              - option "Toplantı · Akşam yemeği"
+          - generic [ref=f13e118]:
+            - generic [ref=f13e119]: Notlar
+            - textbox "Notlar" [ref=f13e120]:
+              - /placeholder: Yer, saat, alerjiler, özel istekler
+          - button "Teklif iste Teklif iste" [ref=f13e122] [cursor=pointer]:
+            - generic [ref=f13e123]:
+              - generic [ref=f13e124]: Teklif iste
+              - text: Teklif iste
+  - contentinfo [ref=f13e128]:
+    - generic [ref=f13e129]:
+      - generic [ref=f13e130]:
+        - link "Ana sayfa" [ref=f13e131] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f13e134]:
+            - text: Sofra
+            - emphasis [ref=f13e135]: Catering
+        - paragraph [ref=f13e136]: Fabrika, okul, hastane, şantiye ve davetler için günlük taze yemek.
+      - generic [ref=f13e137]:
+        - heading "Hizmetler" [level=3] [ref=f13e138]
+        - link "Kurumsal yemek" [ref=f13e139] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Okul ve yurt yemeği" [ref=f13e140] [cursor=pointer]:
+          - /url: /okul-ve-yurt-yemegi/
+        - link "Hastane diyet yemeği" [ref=f13e141] [cursor=pointer]:
+          - /url: /hastane-diyet-yemegi/
+        - link "Şantiye yemeği" [ref=f13e142] [cursor=pointer]:
+          - /url: /santiye-yemegi/
+        - link "Düğün ve davetler" [ref=f13e143] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+      - generic [ref=f13e144]:
+        - heading "Firma & Bölgeler" [level=3] [ref=f13e145]
+        - link "Beylikdüzü Catering" [ref=f13e146] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Menüler ve fiyatlar" [ref=f13e147] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Hakkımızda" [ref=f13e148] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Mutfaktan yazılar" [ref=f13e149] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=f13e150] [cursor=pointer]:
+          - /url: /iletisim/
+      - generic [ref=f13e151]:
+        - heading "İletişim" [level=3] [ref=f13e152]
+        - paragraph [ref=f13e153]: 0555 555 55 55
+        - paragraph [ref=f13e154]: teklif@sofracatering.com
+        - paragraph [ref=f13e155]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12"
+        - paragraph [ref=f13e156]: İstanbul
+    - generic [ref=f13e157]:
+      - generic [ref=f13e158]: © 2026 Sofra Catering
+      - generic [ref=f13e159]: Beylikdüzü & İstanbul Catering · KVKK aydınlatma metni
+  - link "WhatsApp ile yazın" [ref=f13e160] [cursor=pointer]:
+    - /url: https://wa.me/905555555555
+  - button "Şablonu düzenle" [ref=f13e163] [cursor=pointer]
+  - text: Varsayılana dön
+  - generic [ref=f13e172]:
+    - generic [ref=f13e173]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f13e176]
+  - alert [ref=f13e180]

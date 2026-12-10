@@ -1,0 +1,273 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "Ana sayfa" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e7]:
+          - text: Sofra
+          - emphasis [ref=f1e8]: Catering
+      - generic [ref=f1e9]:
+        - link "Biz" [ref=f1e10] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Kurumsal" [ref=f1e11] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Davetler" [ref=f1e12] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+        - link "Menü ve fiyat" [ref=f1e13] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Beylikdüzü" [ref=f1e14] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Yazılar" [ref=f1e15] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=f1e16] [cursor=pointer]:
+          - /url: /iletisim/
+      - link "Teklif al" [ref=f1e17] [cursor=pointer]:
+        - /url: "#teklif"
+  - banner [ref=f1e18]:
+    - img "Catering menü planlama ve kişi başı fiyat seçenekleri" [ref=f1e19]
+    - generic [ref=f1e21]:
+      - navigation "İçerik haritası" [ref=f1e22]:
+        - link "Ana sayfa" [ref=f1e24] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f1e25]:
+          - generic [aria-hidden] [ref=f1e26]: /
+          - generic [ref=f1e27]: Menü ve fiyatlar
+      - heading "Menüler ve kişi başı fiyatlar" [level=1] [ref=f1e28]
+      - paragraph [ref=f1e29]: Kurumsal tabldot, düğün-nişan ve toplantı kokteyl paketleri. Kişi sayısına göre adet indirimi ve anlık bütçe hesaplama.
+      - generic [ref=f1e30]:
+        - link "Fiyat hesapla" [ref=f1e31] [cursor=pointer]:
+          - /url: "#hesap"
+        - link "Kurumsal hizmetler" [ref=f1e32] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+  - main [ref=f1e33]:
+    - generic [ref=f1e35]:
+      - generic [ref=f1e36]:
+        - heading "Paketleri seçin ve karşılaştırın" [level=2] [ref=f1e37]
+        - generic [ref=f1e38]:
+          - paragraph [ref=f1e39]: Fiyatlara KDV dahil değildir. Menüler mevsime göre her hafta değişir; alerjen ve vejetaryen tabak için ek ücret almıyoruz.
+          - tablist
+      - generic [ref=f1e41]:
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]:
+            - heading "Kaça çıkar?" [level=3] [ref=f1e44]
+            - paragraph [ref=f1e45]: Tahmini tutardır; kesin fiyatı teklifte veriyoruz.
+          - generic [ref=f1e46]:
+            - generic [ref=f1e47]: Paket
+            - combobox "Paket" [ref=f1e48]
+          - generic [ref=f1e49]:
+            - generic [ref=f1e50]:
+              - generic [ref=f1e51]: Kişi sayısı
+              - status [ref=f1e52]: "150"
+            - slider "Kişi sayısı" [ref=f1e53]: "150"
+          - generic [ref=f1e54]: Ekstralar
+        - generic [ref=f1e56]:
+          - generic [ref=f1e57]: Tahmini maliyet dökümü · KDV hariç
+          - generic [ref=f1e58]: 0 ₺
+          - link "Bu hesapla teklif iste" [ref=f1e59] [cursor=pointer]:
+            - /url: "#teklif"
+    - generic [ref=f1e61]:
+      - generic [ref=f1e62]:
+        - heading "Tüm paketlerin özet tablosu" [level=2] [ref=f1e63]
+        - paragraph [ref=f1e65]: 250 kişide %4, 500 kişide %7, 1.000 kişide %10 adet indirimi uygulanır.
+      - table [ref=f1e67]:
+        - rowgroup [ref=f1e68]:
+          - row [ref=f1e69]:
+            - columnheader "Kategori" [ref=f1e70]
+            - columnheader "Paket" [ref=f1e71]
+            - columnheader "Kişi Başı (KDV Hariç)" [ref=f1e72]
+            - columnheader "İçerik Özeti" [ref=f1e73]
+        - rowgroup [ref=f1e74]:
+          - row [ref=f1e75]:
+            - cell "Kurumsal günlük yemek" [ref=f1e76]
+            - cell [ref=f1e77]:
+              - strong [ref=f1e78]: Ekonomik tabldot
+            - cell "185 ₺" [ref=f1e79]
+            - cell "Çorba, ana yemek, pilav ya da makarna · Salata ya da tatlı (sırayla) · Sınırsız ekmek ve ayran · Taşımalı servis" [ref=f1e80]
+          - row [ref=f1e81]:
+            - cell "Kurumsal günlük yemek" [ref=f1e82]
+            - cell [ref=f1e83]:
+              - strong [ref=f1e84]: Standart tabldot
+            - cell "245 ₺" [ref=f1e85]
+            - cell "Çorba ve iki ana yemek seçeneği · Zeytinyağlı ve salata bar · Tatlı ya da meyve · Yerinde servis personeli" [ref=f1e86]
+          - row [ref=f1e87]:
+            - cell "Kurumsal günlük yemek" [ref=f1e88]
+            - cell [ref=f1e89]:
+              - strong [ref=f1e90]: Yönetici menüsü
+            - cell "390 ₺" [ref=f1e91]
+            - cell "Başlangıç, ana yemek, tatlı · Izgara ve balık seçenekleri · Porselen ve cam servis · Garson eşliğinde" [ref=f1e92]
+          - row [ref=f1e93]:
+            - cell "Düğün / nişan" [ref=f1e94]
+            - cell [ref=f1e95]:
+              - strong [ref=f1e96]: Klasik menü
+            - cell "950 ₺" [ref=f1e97]
+            - cell "Çorba ve soğuk mezeler · Et sote ya da tavuk şiş · İç pilav ve salata · Baklava ya da kadayıf" [ref=f1e98]
+          - row [ref=f1e99]:
+            - cell "Düğün / nişan" [ref=f1e100]
+            - cell [ref=f1e101]:
+              - strong [ref=f1e102]: Açık büfe
+            - cell "1.250 ₺" [ref=f1e103]
+            - cell "12 çeşit meze ve salata · 3 sıcak ana yemek · Canlı pişirme istasyonu · Tatlı masası ve meyve" [ref=f1e104]
+          - row [ref=f1e105]:
+            - cell "Düğün / nişan" [ref=f1e106]
+            - cell [ref=f1e107]:
+              - strong [ref=f1e108]: Gala
+            - cell "1.850 ₺" [ref=f1e109]
+            - cell "Ara sıcak · Kuzu incik ya da bonfile · Düğün pastası · Gece yarısı çorbası" [ref=f1e110]
+          - row [ref=f1e111]:
+            - cell "Toplantı / kokteyl" [ref=f1e112]
+            - cell [ref=f1e113]:
+              - strong [ref=f1e114]: Kahve arası
+            - cell "140 ₺" [ref=f1e115]
+            - cell "Çay, filtre kahve, su · İki çeşit tuzlu kurabiye · Mini poğaça ve kek · Kurulum ve toplama" [ref=f1e116]
+          - row [ref=f1e117]:
+            - cell "Toplantı / kokteyl" [ref=f1e118]
+            - cell [ref=f1e119]:
+              - strong [ref=f1e120]: Ayakta kokteyl
+            - cell "420 ₺" [ref=f1e121]
+            - cell "10 çeşit kanepe · Mini tatlılar · Alkolsüz içecekler · Dolaşan garson servisi" [ref=f1e122]
+          - row [ref=f1e123]:
+            - cell "Toplantı / kokteyl" [ref=f1e124]
+            - cell [ref=f1e125]:
+              - strong [ref=f1e126]: Akşam yemeği
+            - cell "980 ₺" [ref=f1e127]
+            - cell "Kokteyl ve oturmalı üç kap · Masa örtüsü ve süsleme · Kişiye özel menü kartı · Etkinlik sorumlusu" [ref=f1e128]
+    - generic [ref=f1e130]:
+      - generic [ref=f1e131]:
+        - heading "Fiyatlandırma hakkında" [level=2] [ref=f1e132]
+        - paragraph [ref=f1e133]: Günlük kurumsal anlaşmalarda ay sonu tek fatura kesilir. Davetlerde %30 kapora ile tarih kesinleşir.
+        - generic [ref=f1e134]:
+          - generic [ref=f1e135]:
+            - generic [ref=f1e136]: 250+ Kişi
+            - generic [ref=f1e137]: "%4 adet indirimi"
+          - generic [ref=f1e138]:
+            - generic [ref=f1e139]: 500+ Kişi
+            - generic [ref=f1e140]: "%7 adet indirimi"
+          - generic [ref=f1e141]:
+            - generic [ref=f1e142]: 1.000+ Kişi
+            - generic [ref=f1e143]: "%10 adet indirimi"
+          - generic [ref=f1e144]:
+            - generic [ref=f1e145]: Alerjen / Vegan
+            - generic [ref=f1e146]: Ek ücret alınmaz
+      - generic [ref=f1e147]:
+        - heading "Sık sorulan sorular" [level=2] [ref=f1e148]
+        - generic [ref=f1e149]:
+          - group [ref=f1e150]:
+            - generic "En az kaç kişiye yemek veriyorsunuz?" [ref=f1e151] [cursor=pointer]
+            - paragraph [ref=f1e152]: Davetlerde 20, günlük kurumsal yemekte 50 kişiden başlıyoruz. Daha küçük gruplar için kutu menümüz var.
+          - group [ref=f1e153]:
+            - generic "Mutfağımız yok, olur mu?" [ref=f1e154] [cursor=pointer]
+          - group [ref=f1e155]:
+            - generic "Ne kadar önceden haber vermeliyim?" [ref=f1e156] [cursor=pointer]
+          - group [ref=f1e157]:
+            - generic "Tadım ücretli mi?" [ref=f1e158] [cursor=pointer]
+          - group [ref=f1e159]:
+            - generic "Vejetaryen, vegan, glütensiz?" [ref=f1e160] [cursor=pointer]
+          - group [ref=f1e161]:
+            - generic "Ödeme nasıl?" [ref=f1e162] [cursor=pointer]
+    - generic [ref=f1e163]:
+      - img "Catering davet ve yemek servisi hazırlığı" [ref=f1e164]
+      - generic [ref=f1e165]:
+        - generic [ref=f1e166]:
+          - heading "Kişi sayısını yazın, fiyatı yarın öğlene kadar gönderelim" [level=2] [ref=f1e167]
+          - paragraph [ref=f1e168]: Formu doldurduktan sonra proje sorumlumuz sizi arar. Acelesi olan doğrudan arayabilir ya da WhatsApp'tan yazabilir.
+          - generic [ref=f1e169]:
+            - generic [ref=f1e170]:
+              - generic [ref=f1e171]: Telefon
+              - generic [ref=f1e172]: 0555 555 55 55
+            - generic [ref=f1e173]:
+              - generic [ref=f1e174]: E-posta
+              - generic [ref=f1e175]: teklif@sofracatering.com
+            - generic [ref=f1e176]:
+              - generic [ref=f1e177]: Mutfak
+              - generic [ref=f1e178]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12, İstanbul"
+            - generic [ref=f1e179]:
+              - generic [ref=f1e180]: Saatler
+              - generic [ref=f1e181]: Pazartesi – Cumartesi, 08.00 – 19.00
+        - generic [ref=f1e182]:
+          - generic [ref=f1e183]:
+            - generic [ref=f1e184]: Ad soyad *
+            - textbox "Ad soyad *" [ref=f1e185]
+          - generic [ref=f1e186]:
+            - generic [ref=f1e187]: Firma / kurum
+            - textbox "Firma / kurum" [ref=f1e188]
+          - generic [ref=f1e189]:
+            - generic [ref=f1e190]: Telefon *
+            - textbox "Telefon *" [ref=f1e191]:
+              - /placeholder: 05xx xxx xx xx
+          - generic [ref=f1e192]:
+            - generic [ref=f1e193]: E-posta
+            - textbox "E-posta" [ref=f1e194]
+          - generic [ref=f1e195]:
+            - generic [ref=f1e196]: Hizmet *
+            - combobox "Hizmet *" [ref=f1e197]:
+              - option "Seçin" [selected]
+              - option "Kurumsal günlük yemek"
+              - option "Düğün / nişan"
+              - option "Toplantı / kokteyl"
+              - option "Okul / yurt yemeği"
+              - option "Hastane / diyet menü"
+              - option "Şantiye / saha yemeği"
+              - option "Diğer"
+          - generic [ref=f1e198]:
+            - generic [ref=f1e199]: Başlangıç ya da etkinlik tarihi *
+            - textbox "Başlangıç ya da etkinlik tarihi *" [ref=f1e200]
+          - generic [ref=f1e201]:
+            - generic [ref=f1e202]: Kişi sayısı *
+            - spinbutton "Kişi sayısı *" [ref=f1e203]: "150"
+          - generic [ref=f1e204]:
+            - generic [ref=f1e205]: Paket
+            - combobox "Paket" [ref=f1e206]:
+              - option "Henüz karar vermedim" [selected]
+          - generic [ref=f1e207]:
+            - generic [ref=f1e208]: Notlar
+            - textbox "Notlar" [ref=f1e209]:
+              - /placeholder: Yer, saat, alerjiler, özel istekler
+          - button "Teklif iste" [ref=f1e211] [cursor=pointer]
+  - contentinfo [ref=f1e212]:
+    - generic [ref=f1e213]:
+      - generic [ref=f1e214]:
+        - link "Ana sayfa" [ref=f1e215] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f1e218]:
+            - text: Sofra
+            - emphasis [ref=f1e219]: Catering
+        - paragraph [ref=f1e220]: Fabrika, okul, hastane, şantiye ve davetler için günlük taze yemek.
+      - generic [ref=f1e221]:
+        - heading "Hizmetler" [level=3] [ref=f1e222]
+        - link "Kurumsal yemek" [ref=f1e223] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Okul ve yurt yemeği" [ref=f1e224] [cursor=pointer]:
+          - /url: /okul-ve-yurt-yemegi/
+        - link "Hastane diyet yemeği" [ref=f1e225] [cursor=pointer]:
+          - /url: /hastane-diyet-yemegi/
+        - link "Şantiye yemeği" [ref=f1e226] [cursor=pointer]:
+          - /url: /santiye-yemegi/
+        - link "Düğün ve davetler" [ref=f1e227] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+      - generic [ref=f1e228]:
+        - heading "Firma & Bölgeler" [level=3] [ref=f1e229]
+        - link "Beylikdüzü Catering" [ref=f1e230] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Menüler ve fiyatlar" [ref=f1e231] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Hakkımızda" [ref=f1e232] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Mutfaktan yazılar" [ref=f1e233] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=f1e234] [cursor=pointer]:
+          - /url: /iletisim/
+      - generic [ref=f1e235]:
+        - heading "İletişim" [level=3] [ref=f1e236]
+        - paragraph [ref=f1e237]: 0555 555 55 55
+        - paragraph [ref=f1e238]: teklif@sofracatering.com
+        - paragraph [ref=f1e239]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12"
+        - paragraph [ref=f1e240]: İstanbul
+    - generic [ref=f1e241]:
+      - generic [ref=f1e242]: © 2026 Sofra Catering
+      - generic [ref=f1e243]: Beylikdüzü & İstanbul Catering · KVKK aydınlatma metni
+  - link "WhatsApp ile yazın" [ref=f1e244] [cursor=pointer]:
+    - /url: https://wa.me/905555555555
+  - button "Şablonu düzenle" [ref=f1e247] [cursor=pointer]
+  - generic [ref=f1e256]:
+    - generic [ref=f1e257]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f1e260]

@@ -1,0 +1,8 @@
+[     321ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[     358ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[     714ms] [WARNING] [.WebGL-0x60b400623600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @ https://www.openstreetmap.org/export/embed.html?bbox=28.615%2C40.985%2C28.675%2C41.025&layer=mapnik&marker=41.0048%2C28.6416:1
+[     817ms] [WARNING] [.WebGL-0x60b400623600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @ https://www.openstreetmap.org/export/embed.html?bbox=28.615%2C40.985%2C28.675%2C41.025&layer=mapnik&marker=41.0048%2C28.6416:1
+[     839ms] [WARNING] [.WebGL-0x60b400623600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @ https://www.openstreetmap.org/export/embed.html?bbox=28.615%2C40.985%2C28.675%2C41.025&layer=mapnik&marker=41.0048%2C28.6416:1
+[     862ms] [WARNING] [.WebGL-0x60b400623600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) @ https://www.openstreetmap.org/export/embed.html?bbox=28.615%2C40.985%2C28.675%2C41.025&layer=mapnik&marker=41.0048%2C28.6416:1
+[  208815ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  208922ms] [LOG] [Fast Refresh] done in 58ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715

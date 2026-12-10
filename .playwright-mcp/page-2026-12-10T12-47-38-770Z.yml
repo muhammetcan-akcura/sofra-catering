@@ -1,0 +1,329 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - navigation [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link "Ana sayfa" [ref=f1e5] [cursor=pointer]:
+          - /url: "#top"
+          - generic [ref=f1e8]:
+            - text: Sofra
+            - emphasis [ref=f1e9]: Catering
+        - generic [ref=f1e10]:
+          - link "Biz" [ref=f1e11] [cursor=pointer]:
+            - /url: /hakkimizda/
+          - link "Kurumsal" [ref=f1e12] [cursor=pointer]:
+            - /url: /kurumsal-yemek/
+          - link "Davetler" [ref=f1e13] [cursor=pointer]:
+            - /url: /dugun-ve-davet-catering/
+          - link "Menü ve fiyat" [ref=f1e14] [cursor=pointer]:
+            - /url: /menuler-ve-fiyatlar/
+          - link "Beylikdüzü" [ref=f1e15] [cursor=pointer]:
+            - /url: /beylikduzu-catering/
+          - link "Yazılar" [ref=f1e16] [cursor=pointer]:
+            - /url: /blog/
+          - link "İletişim" [ref=f1e17] [cursor=pointer]:
+            - /url: /iletisim/
+        - link "Teklif al" [ref=f1e18] [cursor=pointer]:
+          - /url: "#teklif"
+    - banner [ref=f1e19]:
+      - img "Sofra Catering merkez mutfağında öğle yemeği servisi hazırlığı" [ref=f1e21]
+      - img "Düğün ve özel davetler için catering sunumu" [ref=f1e23]
+      - img "Kazanlarda günlük taze kurumsal yemek üretimi" [ref=f1e25]
+      - generic [ref=f1e26]:
+        - generic [ref=f1e27]:
+          - generic [ref=f1e28]:
+            - heading "Öğlen 12.00'de 4.500 tabak masada" [level=1] [ref=f1e29]
+            - paragraph [ref=f1e30]: Sabah 06.00'da yanan ocaklardan fabrika, okul ve hastane yemekhanelerine; her gün aynı saatte, aynı sıcaklıkta.
+            - generic [ref=f1e31]:
+              - link "Fiyat isteyin" [ref=f1e32] [cursor=pointer]:
+                - /url: "#teklif"
+              - link "Menüleri görün" [ref=f1e33] [cursor=pointer]:
+                - /url: "#paketler"
+          - complementary "Günün menüsü" [ref=f1e34]:
+            - generic [ref=f1e35]:
+              - generic [ref=f1e36]: Sofra Catering · merkez mutfak
+              - generic [ref=f1e37]: Günün Menüsü
+            - generic [ref=f1e39]:
+              - generic [ref=f1e40]: Kurumsal tabldot · örnek menü
+              - generic [ref=f1e41]: Saat 11.00'deyola çıkar
+        - generic [ref=f1e43]:
+          - button "Merkez mutfak" [ref=f1e44] [cursor=pointer]
+          - button "Davetler" [ref=f1e47] [cursor=pointer]
+          - button "Üretim" [ref=f1e49] [cursor=pointer]
+          - generic [ref=f1e51]:
+            - button "Önceki fotoğraf" [ref=f1e52] [cursor=pointer]
+            - button "Sonraki fotoğraf" [ref=f1e55] [cursor=pointer]
+    - generic [ref=f1e60]:
+      - generic [ref=f1e61]:
+        - heading "2008'den beri öğle yemeği işindeyiz" [level=2] [ref=f1e62]
+        - paragraph [ref=f1e63]: Sofra Catering, İstanbul'daki merkez mutfağında her gün 4.500 öğün pişiriyor. Menüyü diyetisyenimiz yazar, tencereyi aşçıbaşımız kontrol eder, aracı kendi şoförümüz sürer. Arada taşeron yok.
+        - generic [ref=f1e64]:
+          - generic [ref=f1e65]:
+            - term [ref=f1e66]: Mutfak
+            - definition [ref=f1e67]: 2.400 m², ISO 22000 belgeli
+          - generic [ref=f1e68]:
+            - term [ref=f1e69]: Ekip
+            - definition [ref=f1e70]: 38 aşçı, 2 diyetisyen, 1 gıda mühendisi
+          - generic [ref=f1e71]:
+            - term [ref=f1e72]: Araçlar
+            - definition [ref=f1e73]: 14 ısı kontrollü kamyonet
+          - generic [ref=f1e74]:
+            - term [ref=f1e75]: Bölge
+            - definition [ref=f1e76]: İstanbul ve 120 km çevresi
+        - generic [ref=f1e77]:
+          - link "Hakkımızda ve bir günümüz" [ref=f1e78] [cursor=pointer]:
+            - /url: /hakkimizda/
+          - link "Beylikdüzü Catering" [ref=f1e79] [cursor=pointer]:
+            - /url: /beylikduzu-catering/
+      - paragraph [ref=f1e82]: Sayılar, fiyatlar ve yorumlar örnektir; sol alttaki panelden firmanıza göre düzenleyin.
+    - generic [ref=f1e85]:
+      - heading "Kimlere yemek çıkarıyoruz" [level=2] [ref=f1e86]
+      - paragraph [ref=f1e88]: Fabrikada vardiya saati, okulda porsiyon, hastanede diyet kuralı belirler. Menüyü ona göre yazıyoruz.
+    - generic [ref=f1e92]:
+      - heading "30 saniyede WhatsApp teklif sihirbazı" [level=2] [ref=f1e93]
+      - paragraph [ref=f1e95]: Uzun form doldurmadan 3 adımda ihtiyacınızı seçin, hazır teklif mesajınız tek tıkla WhatsApp'a aktarılsın.
+    - generic [ref=f1e98]:
+      - generic [ref=f1e99]:
+        - heading "Mutfağınız varsa orada, yoksa bizde pişer" [level=2] [ref=f1e100]
+        - paragraph [ref=f1e102]: Tesisinizin altyapısına ve kişi sayısına göre üç şekilde çalışıyoruz. Hangisinin uygun olduğuna ilk ziyarette birlikte karar veriyoruz.
+      - generic [ref=f1e103]:
+        - article [ref=f1e104]:
+          - generic [ref=f1e105]: "1"
+          - heading "Taşımalı yemek" [level=3] [ref=f1e106]
+          - paragraph [ref=f1e107]: Yemek merkez mutfağımızda pişer, termoboxlarla öğün saatinde gelir. Sizden yalnızca bir yemekhane gerekir.
+          - generic [ref=f1e108]:
+            - generic [ref=f1e109]:
+              - term [ref=f1e110]: Kişi sayısı
+              - definition [ref=f1e111]: 50 – 2.000
+            - generic [ref=f1e112]:
+              - term [ref=f1e113]: Kimler için
+              - definition [ref=f1e114]: Ofis, fabrika, okul
+            - generic [ref=f1e115]:
+              - term [ref=f1e116]: Başlangıç
+              - definition [ref=f1e117]: 5 iş günü
+        - article [ref=f1e118]:
+          - generic [ref=f1e119]: "2"
+          - heading "Yerinde üretim" [level=3] [ref=f1e120]
+          - paragraph [ref=f1e121]: Sizin mutfağınızda bizim aşçılarımız pişirir. Ekipman bakımı, stok ve personel bizde.
+          - generic [ref=f1e122]:
+            - generic [ref=f1e123]:
+              - term [ref=f1e124]: Kişi sayısı
+              - definition [ref=f1e125]: 500 ve üzeri
+            - generic [ref=f1e126]:
+              - term [ref=f1e127]: Kimler için
+              - definition [ref=f1e128]: Hastane, yurt, büyük fabrika
+            - generic [ref=f1e129]:
+              - term [ref=f1e130]: Başlangıç
+              - definition [ref=f1e131]: 3 – 4 hafta
+        - article [ref=f1e132]:
+          - generic [ref=f1e133]: "3"
+          - heading "Karma" [level=3] [ref=f1e134]
+          - paragraph [ref=f1e135]: Ana yemek bizde pişer; salata, ızgara ve servis sizin mekânınızda hazırlanır.
+          - generic [ref=f1e136]:
+            - generic [ref=f1e137]:
+              - term [ref=f1e138]: Kişi sayısı
+              - definition [ref=f1e139]: 200 – 1.500
+            - generic [ref=f1e140]:
+              - term [ref=f1e141]: Kimler için
+              - definition [ref=f1e142]: Kampüs, şantiye, AVM
+            - generic [ref=f1e143]:
+              - term [ref=f1e144]: Başlangıç
+              - definition [ref=f1e145]: 2 hafta
+    - generic [ref=f1e147]:
+      - generic [ref=f1e148]:
+        - heading "Mutfakta bir gün" [level=2] [ref=f1e149]
+        - paragraph [ref=f1e151]: Bir kurumsal öğle yemeğinin saat saat yolculuğu. Her adımın kaydı tutulur, isterseniz size de gönderilir.
+      - generic [ref=f1e152]:
+        - generic [ref=f1e157]: 1/7
+        - list
+    - generic [ref=f1e161]:
+      - generic [ref=f1e162]:
+        - heading "Menüler ve kişi başı fiyatlar" [level=2] [ref=f1e163]
+        - generic [ref=f1e164]:
+          - paragraph [ref=f1e165]: Fiyatlara KDV dahil değildir. Menüler mevsime göre her hafta değişir; alerjen ve vejetaryen tabak için ek ücret almıyoruz.
+          - tablist
+      - generic [ref=f1e167]:
+        - generic [ref=f1e168]:
+          - generic [ref=f1e169]:
+            - heading "Kaça çıkar?" [level=3] [ref=f1e170]
+            - paragraph [ref=f1e171]: Tahmini tutardır; kesin fiyatı teklifte veriyoruz.
+          - generic [ref=f1e172]:
+            - generic [ref=f1e173]: Paket
+            - combobox "Paket" [ref=f1e174]
+          - generic [ref=f1e175]:
+            - generic [ref=f1e176]:
+              - generic [ref=f1e177]: Kişi sayısı
+              - status [ref=f1e178]: "150"
+            - slider "Kişi sayısı" [ref=f1e179]: "150"
+          - generic [ref=f1e180]: Ekstralar
+        - generic [ref=f1e182]:
+          - generic [ref=f1e183]: Tahmini hesap · KDV hariç
+          - generic [ref=f1e184]: 0 ₺
+          - link "Bu hesapla teklif iste" [ref=f1e185] [cursor=pointer]:
+            - /url: "#teklif"
+    - generic [ref=f1e187]:
+      - generic [ref=f1e188]:
+        - generic [ref=f1e189]:
+          - heading "Müşterilerimizden" [level=2] [ref=f1e190]
+          - generic [ref=f1e191]:
+            - generic [ref=f1e192]: Google Yorumları
+            - generic [ref=f1e199]:
+              - generic [ref=f1e200]: "4.9"
+              - generic [ref=f1e201]:
+                - generic "5 üzerinden 4,9 yıldız" [ref=f1e202]: ★★★★★
+                - generic [ref=f1e203]: 128 değerlendirme · Örnek
+        - generic "Google müşteri yorumları" [ref=f1e204]
+      - generic "Örnek referanslar" [ref=f1e205]:
+        - generic [ref=f1e206]: Marmara Tekstil
+        - generic [ref=f1e207]: Atlas Lojistik
+        - generic [ref=f1e208]: Kuzey Koleji
+        - generic [ref=f1e209]: Park Hastanesi
+        - generic [ref=f1e210]: Liman İnşaat
+        - generic [ref=f1e211]: Örnek referans adları.
+    - generic [ref=f1e214]:
+      - heading "Son işlerimizden" [level=2] [ref=f1e215]
+      - paragraph [ref=f1e217]: Davetler, kurumsal büfeler ve mutfaktan kareler. Büyütmek için tıklayın.
+    - generic [ref=f1e219]:
+      - generic [ref=f1e220]:
+        - heading "Belgelerimiz" [level=2] [ref=f1e221]
+        - paragraph [ref=f1e222]: İhalede ve sözleşmede istenenlerin hepsi günceldir; kopyalarını teklifle birlikte göndeririz.
+        - generic [ref=f1e223]:
+          - generic [ref=f1e224]:
+            - generic [ref=f1e225]: ISO 22000
+            - generic [ref=f1e226]: Gıda güvenliği
+          - generic [ref=f1e227]:
+            - generic [ref=f1e228]: ISO 9001
+            - generic [ref=f1e229]: Kalite yönetimi
+          - generic [ref=f1e230]:
+            - generic [ref=f1e231]: HACCP
+            - generic [ref=f1e232]: Kritik kontrol noktaları
+          - generic [ref=f1e233]:
+            - generic [ref=f1e234]: TSE Hizmet Yeterlilik
+            - generic [ref=f1e235]: Toplu yemek
+          - generic [ref=f1e236]:
+            - generic [ref=f1e237]: İşletme kayıt belgesi
+            - generic [ref=f1e238]: Tarım ve Orman Bakanlığı
+      - generic [ref=f1e239]:
+        - heading "Sık sorulan sorular" [level=2] [ref=f1e240]
+        - generic [ref=f1e241]:
+          - group [ref=f1e242]:
+            - generic "En az kaç kişiye yemek veriyorsunuz?" [ref=f1e243] [cursor=pointer]
+            - paragraph [ref=f1e244]: Davetlerde 20, günlük kurumsal yemekte 50 kişiden başlıyoruz. Daha küçük gruplar için kutu menümüz var.
+          - group [ref=f1e245]:
+            - generic "Mutfağımız yok, olur mu?" [ref=f1e246] [cursor=pointer]
+          - group [ref=f1e247]:
+            - generic "Ne kadar önceden haber vermeliyim?" [ref=f1e248] [cursor=pointer]
+          - group [ref=f1e249]:
+            - generic "Tadım ücretli mi?" [ref=f1e250] [cursor=pointer]
+          - group [ref=f1e251]:
+            - generic "Vejetaryen, vegan, glütensiz?" [ref=f1e252] [cursor=pointer]
+          - group [ref=f1e253]:
+            - generic "Ödeme nasıl?" [ref=f1e254] [cursor=pointer]
+    - generic [ref=f1e257]:
+      - heading "Mutfaktan yazılar" [level=2] [ref=f1e258]
+      - paragraph [ref=f1e260]: Örnek yazı başlıkları; arama motorunda görünmek için kendi yazılarınızla doldurun.
+    - generic [ref=f1e261]:
+      - img "Catering davet ve yemek servisi hazırlığı" [ref=f1e262]
+      - generic [ref=f1e263]:
+        - generic [ref=f1e264]:
+          - heading "Kişi sayısını yazın, fiyatı yarın öğlene kadar gönderelim" [level=2] [ref=f1e265]
+          - paragraph [ref=f1e266]: Formu doldurduktan sonra proje sorumlumuz sizi arar. Acelesi olan doğrudan arayabilir ya da WhatsApp'tan yazabilir.
+          - generic [ref=f1e267]:
+            - generic [ref=f1e268]:
+              - generic [ref=f1e269]: Telefon
+              - generic [ref=f1e270]: 0555 555 55 55
+            - generic [ref=f1e271]:
+              - generic [ref=f1e272]: E-posta
+              - generic [ref=f1e273]: teklif@sofracatering.com
+            - generic [ref=f1e274]:
+              - generic [ref=f1e275]: Mutfak
+              - generic [ref=f1e276]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12, İstanbul"
+            - generic [ref=f1e277]:
+              - generic [ref=f1e278]: Saatler
+              - generic [ref=f1e279]: Pazartesi – Cumartesi, 08.00 – 19.00
+        - generic [ref=f1e280]:
+          - generic [ref=f1e281]:
+            - generic [ref=f1e282]: Ad soyad *
+            - textbox "Ad soyad *" [ref=f1e283]
+          - generic [ref=f1e284]:
+            - generic [ref=f1e285]: Firma / kurum
+            - textbox "Firma / kurum" [ref=f1e286]
+          - generic [ref=f1e287]:
+            - generic [ref=f1e288]: Telefon *
+            - textbox "Telefon *" [ref=f1e289]:
+              - /placeholder: 05xx xxx xx xx
+          - generic [ref=f1e290]:
+            - generic [ref=f1e291]: E-posta
+            - textbox "E-posta" [ref=f1e292]
+          - generic [ref=f1e293]:
+            - generic [ref=f1e294]: Hizmet *
+            - combobox "Hizmet *" [ref=f1e295]:
+              - option "Seçin" [selected]
+              - option "Kurumsal günlük yemek"
+              - option "Düğün / nişan"
+              - option "Toplantı / kokteyl"
+              - option "Okul / yurt yemeği"
+              - option "Hastane / diyet menü"
+              - option "Şantiye / saha yemeği"
+              - option "Diğer"
+          - generic [ref=f1e296]:
+            - generic [ref=f1e297]: Başlangıç ya da etkinlik tarihi *
+            - textbox "Başlangıç ya da etkinlik tarihi *" [ref=f1e298]
+          - generic [ref=f1e299]:
+            - generic [ref=f1e300]: Kişi sayısı *
+            - spinbutton "Kişi sayısı *" [ref=f1e301]: "150"
+          - generic [ref=f1e302]:
+            - generic [ref=f1e303]: Paket
+            - combobox "Paket" [ref=f1e304]:
+              - option "Henüz karar vermedim" [selected]
+          - generic [ref=f1e305]:
+            - generic [ref=f1e306]: Notlar
+            - textbox "Notlar" [ref=f1e307]:
+              - /placeholder: Yer, saat, alerjiler, özel istekler
+          - button "Teklif iste" [ref=f1e309] [cursor=pointer]
+    - contentinfo [ref=f1e310]:
+      - generic [ref=f1e311]:
+        - generic [ref=f1e312]:
+          - link "Başa dön" [ref=f1e313] [cursor=pointer]:
+            - /url: "#top"
+            - generic [ref=f1e316]:
+              - text: Sofra
+              - emphasis [ref=f1e317]: Catering
+          - paragraph [ref=f1e318]: Fabrika, okul, hastane, şantiye ve davetler için günlük taze yemek.
+        - generic [ref=f1e319]:
+          - heading "Hizmetler" [level=3] [ref=f1e320]
+          - link "Kurumsal yemek" [ref=f1e321] [cursor=pointer]:
+            - /url: /kurumsal-yemek/
+          - link "Okul ve yurt yemeği" [ref=f1e322] [cursor=pointer]:
+            - /url: /okul-ve-yurt-yemegi/
+          - link "Hastane diyet yemeği" [ref=f1e323] [cursor=pointer]:
+            - /url: /hastane-diyet-yemegi/
+          - link "Şantiye yemeği" [ref=f1e324] [cursor=pointer]:
+            - /url: /santiye-yemegi/
+          - link "Düğün ve davetler" [ref=f1e325] [cursor=pointer]:
+            - /url: /dugun-ve-davet-catering/
+        - generic [ref=f1e326]:
+          - heading "Firma & Bölgeler" [level=3] [ref=f1e327]
+          - link "Beylikdüzü Catering" [ref=f1e328] [cursor=pointer]:
+            - /url: /beylikduzu-catering/
+          - link "Menüler ve fiyatlar" [ref=f1e329] [cursor=pointer]:
+            - /url: /menuler-ve-fiyatlar/
+          - link "Hakkımızda" [ref=f1e330] [cursor=pointer]:
+            - /url: /hakkimizda/
+          - link "Yazılar" [ref=f1e331] [cursor=pointer]:
+            - /url: /blog/
+          - link "İletişim" [ref=f1e332] [cursor=pointer]:
+            - /url: /iletisim/
+        - generic [ref=f1e333]:
+          - heading "İletişim" [level=3] [ref=f1e334]
+          - paragraph [ref=f1e335]: 0555 555 55 55
+          - paragraph [ref=f1e336]: teklif@sofracatering.com
+          - paragraph [ref=f1e337]: İstanbul
+      - generic [ref=f1e338]:
+        - generic [ref=f1e339]: © 2026 Sofra Catering
+        - generic [ref=f1e340]: "Fotoğraflar: Unsplash · KVKK aydınlatma metni · Çerez politikası"
+    - link "WhatsApp ile yazın" [ref=f1e341] [cursor=pointer]:
+      - /url: https://wa.me/905555555555
+    - button "Şablonu düzenle" [ref=f1e344] [cursor=pointer]
+  - generic [ref=f1e353]:
+    - generic [ref=f1e354]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f1e357]

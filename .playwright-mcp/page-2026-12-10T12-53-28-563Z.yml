@@ -1,0 +1,207 @@
+- generic [active] [ref=f6e1]:
+  - navigation [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - link "Ana sayfa" [ref=f6e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f6e7]:
+          - text: Sofra
+          - emphasis [ref=f6e8]: Catering
+      - generic [ref=f6e9]:
+        - link "Biz" [ref=f6e10] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Kurumsal" [ref=f6e11] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Davetler" [ref=f6e12] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+        - link "Menü ve fiyat" [ref=f6e13] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Beylikdüzü" [ref=f6e14] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Yazılar" [ref=f6e15] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=f6e16] [cursor=pointer]:
+          - /url: /iletisim/
+      - link "0555 555 55 55" [ref=f6e17] [cursor=pointer]:
+        - /url: "#teklif"
+      - link "Teklif al" [ref=f6e18] [cursor=pointer]:
+        - /url: "#teklif"
+  - banner [ref=f6e19]:
+    - img "Merkez mutfakta gıda mühendisi denetimi ve kalite kontrol" [ref=f6e20]
+    - generic [ref=f6e22]:
+      - navigation "İçerik haritası" [ref=f6e23]:
+        - link "Ana sayfa" [ref=f6e25] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f6e26]:
+          - generic [aria-hidden] [ref=f6e27]: /
+          - generic [ref=f6e28]: Mutfaktan yazılar
+      - heading "Mutfaktan yazılar" [level=1] [ref=f6e29]
+      - paragraph [ref=f6e30]: Toplu yemek fiyatlandırması, porsiyon planlaması ve kurumsal sözleşme süreçleri hakkında pratik rehberler.
+      - generic [ref=f6e31]:
+        - link "Teklif isteyin" [ref=f6e32] [cursor=pointer]:
+          - /url: "#teklif"
+        - link "Menü ve fiyatlar" [ref=f6e33] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+  - main [ref=f6e34]:
+    - generic [ref=f6e35]:
+      - generic [ref=f6e37]:
+        - generic [ref=f6e38]:
+          - heading "Tüm rehber yazılar" [level=2] [ref=f6e39]
+          - paragraph [ref=f6e41]: Satın alma yöneticileri, okul müdürleri ve etkinlik planlayıcıları için saha notları.
+        - generic [ref=f6e42]:
+          - 'link "Merkez mutfakta kalite kontrol ve gıda mühendisi denetimi 3 Aralık 2026 · 6 dk Toplu yemekte kişi başı fiyatı ne belirler? Tabldot ve toplu yemek fiyatlarını etkileyen 6 temel faktör: porsiyon gramajı, et/tavuk oranı, servis modeli, lojistik mesafe ve kişi sayısı." [ref=f6e43] [cursor=pointer]':
+            - /url: /blog/toplu-yemekte-kisi-basi-fiyati-ne-belirler/
+            - img "Merkez mutfakta kalite kontrol ve gıda mühendisi denetimi" [ref=f6e45]
+            - generic [ref=f6e46]: 3 Aralık 2026 · 6 dk
+            - heading "Toplu yemekte kişi başı fiyatı ne belirler?" [level=3] [ref=f6e48]
+            - paragraph [ref=f6e49]: "Tabldot ve toplu yemek fiyatlarını etkileyen 6 temel faktör: porsiyon gramajı, et/tavuk oranı, servis modeli, lojistik mesafe ve kişi sayısı."
+          - link "Okul yemekhanesi için hazırlanan dengeli öğle yemeği menüsü 18 Kasım 2026 · 5 dk Okul menüsünde porsiyonu nasıl hesaplıyoruz Anaokulu, ilkokul ve lise öğrencileri için yaş grubuna göre kalori, protein ve porsiyon gramajı planlaması nasıl yapılır?" [ref=f6e50] [cursor=pointer]:
+            - /url: /blog/okul-menusunde-porsiyon-hesaplama/
+            - img "Okul yemekhanesi için hazırlanan dengeli öğle yemeği menüsü" [ref=f6e52]
+            - generic [ref=f6e53]: 18 Kasım 2026 · 5 dk
+            - heading "Okul menüsünde porsiyonu nasıl hesaplıyoruz" [level=3] [ref=f6e55]
+            - paragraph [ref=f6e56]: Anaokulu, ilkokul ve lise öğrencileri için yaş grubuna göre kalori, protein ve porsiyon gramajı planlaması nasıl yapılır?
+          - link "Sabah mal kabulünde taze sebze ve et kontrolü 29 Ekim 2026 · 4 dk Yemek firmasıyla sözleşmeden önce sorulacak 10 soru Kurumsal catering veya tabldot sözleşmesi imzalamadan önce ISO 22000, şahit numune, termobox sıcaklığı ve yedek plan hakkında sormanız gerekenler." [ref=f6e57] [cursor=pointer]:
+            - /url: /blog/yemek-firmasiyla-sozlesmeden-once-sorulacak-10-soru/
+            - img "Sabah mal kabulünde taze sebze ve et kontrolü" [ref=f6e59]
+            - generic [ref=f6e60]: 29 Ekim 2026 · 4 dk
+            - heading "Yemek firmasıyla sözleşmeden önce sorulacak 10 soru" [level=3] [ref=f6e62]
+            - paragraph [ref=f6e63]: Kurumsal catering veya tabldot sözleşmesi imzalamadan önce ISO 22000, şahit numune, termobox sıcaklığı ve yedek plan hakkında sormanız gerekenler.
+      - complementary "Reklam" [ref=f6e64]:
+        - generic [ref=f6e65]:
+          - generic [ref=f6e66]: Reklam
+          - link "Kurumsal açık büfe yemek servisi Kurumsal yemek Fabrikanıza her gün sıcak tabldot Günde 50 kişiden başlar. Diyetisyen onaylı, gramajı sabit menü. kişi başı 185 ₺’den Teklif al" [ref=f6e67] [cursor=pointer]:
+            - /url: /kurumsal-yemek/
+            - img "Kurumsal açık büfe yemek servisi" [ref=f6e68]
+            - generic [ref=f6e69]:
+              - generic [ref=f6e70]: Kurumsal yemek
+              - generic [ref=f6e71]: Fabrikanıza her gün sıcak tabldot
+              - generic [ref=f6e72]: Günde 50 kişiden başlar. Diyetisyen onaylı, gramajı sabit menü.
+              - emphasis [ref=f6e73]:
+                - text: kişi başı
+                - strong [ref=f6e74]: 185 ₺’den
+              - generic [ref=f6e75]:
+                - text: Teklif al
+                - generic [aria-hidden] [ref=f6e76]: →
+      - complementary "Reklam" [ref=f6e77]:
+        - generic [ref=f6e78]:
+          - generic [ref=f6e79]: Reklam
+          - link "Düğün ve davet catering sunumu Düğün ve davet 20 kişilik kokteylden 1.500 kişilik düğüne Tadım, servis ekibi, masa ve örtü dahil. kişi başı 950 ₺’den Tarih sor" [ref=f6e80] [cursor=pointer]:
+            - /url: /dugun-ve-davet-catering/
+            - img "Düğün ve davet catering sunumu" [ref=f6e81]
+            - generic [ref=f6e82]:
+              - generic [ref=f6e83]: Düğün ve davet
+              - generic [ref=f6e84]: 20 kişilik kokteylden 1.500 kişilik düğüne
+              - generic [ref=f6e85]: Tadım, servis ekibi, masa ve örtü dahil.
+              - emphasis [ref=f6e86]:
+                - text: kişi başı
+                - strong [ref=f6e87]: 950 ₺’den
+              - generic [ref=f6e88]:
+                - text: Tarih sor
+                - generic [aria-hidden] [ref=f6e89]: →
+    - generic [ref=f6e90]:
+      - img "Catering davet ve yemek servisi hazırlığı" [ref=f6e91]
+      - generic [ref=f6e92]:
+        - generic [ref=f6e93]:
+          - heading "Kişi sayısını yazın, fiyatı yarın öğlene kadar gönderelim" [level=2] [ref=f6e94]
+          - paragraph [ref=f6e95]: Formu doldurduktan sonra proje sorumlumuz sizi arar. Acelesi olan doğrudan arayabilir ya da WhatsApp'tan yazabilir.
+          - generic [ref=f6e96]:
+            - generic [ref=f6e97]:
+              - generic [ref=f6e98]: Telefon
+              - generic [ref=f6e99]: 0555 555 55 55
+            - generic [ref=f6e100]:
+              - generic [ref=f6e101]: E-posta
+              - generic [ref=f6e102]: teklif@sofracatering.com
+            - generic [ref=f6e103]:
+              - generic [ref=f6e104]: Mutfak
+              - generic [ref=f6e105]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12, İstanbul"
+            - generic [ref=f6e106]:
+              - generic [ref=f6e107]: Saatler
+              - generic [ref=f6e108]: Pazartesi – Cumartesi, 08.00 – 19.00
+        - generic [ref=f6e109]:
+          - generic [ref=f6e110]:
+            - generic [ref=f6e111]: Ad soyad *
+            - textbox "Ad soyad *" [ref=f6e112]
+          - generic [ref=f6e113]:
+            - generic [ref=f6e114]: Firma / kurum
+            - textbox "Firma / kurum" [ref=f6e115]
+          - generic [ref=f6e116]:
+            - generic [ref=f6e117]: Telefon *
+            - textbox "Telefon *" [ref=f6e118]:
+              - /placeholder: 05xx xxx xx xx
+          - generic [ref=f6e119]:
+            - generic [ref=f6e120]: E-posta
+            - textbox "E-posta" [ref=f6e121]
+          - generic [ref=f6e122]:
+            - generic [ref=f6e123]: Hizmet *
+            - combobox "Hizmet *" [ref=f6e124]:
+              - option "Seçin" [selected]
+              - option "Kurumsal günlük yemek"
+              - option "Düğün / nişan"
+              - option "Toplantı / kokteyl"
+              - option "Okul / yurt yemeği"
+              - option "Hastane / diyet menü"
+              - option "Şantiye / saha yemeği"
+              - option "Diğer"
+          - generic [ref=f6e125]:
+            - generic [ref=f6e126]: Başlangıç ya da etkinlik tarihi *
+            - textbox "Başlangıç ya da etkinlik tarihi *" [ref=f6e127]
+          - generic [ref=f6e128]:
+            - generic [ref=f6e129]: Kişi sayısı *
+            - spinbutton "Kişi sayısı *" [ref=f6e130]: "150"
+          - generic [ref=f6e131]:
+            - generic [ref=f6e132]: Paket
+            - combobox "Paket" [ref=f6e133]:
+              - option "Henüz karar vermedim" [selected]
+          - generic [ref=f6e134]:
+            - generic [ref=f6e135]: Notlar
+            - textbox "Notlar" [ref=f6e136]:
+              - /placeholder: Yer, saat, alerjiler, özel istekler
+          - button "Teklif iste" [ref=f6e138] [cursor=pointer]
+  - contentinfo [ref=f6e139]:
+    - generic [ref=f6e140]:
+      - generic [ref=f6e141]:
+        - link "Ana sayfa" [ref=f6e142] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f6e145]:
+            - text: Sofra
+            - emphasis [ref=f6e146]: Catering
+        - paragraph [ref=f6e147]: Fabrika, okul, hastane, şantiye ve davetler için günlük taze yemek.
+      - generic [ref=f6e148]:
+        - heading "Hizmetler" [level=3] [ref=f6e149]
+        - link "Kurumsal yemek" [ref=f6e150] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Okul ve yurt yemeği" [ref=f6e151] [cursor=pointer]:
+          - /url: /okul-ve-yurt-yemegi/
+        - link "Hastane diyet yemeği" [ref=f6e152] [cursor=pointer]:
+          - /url: /hastane-diyet-yemegi/
+        - link "Şantiye yemeği" [ref=f6e153] [cursor=pointer]:
+          - /url: /santiye-yemegi/
+        - link "Düğün ve davetler" [ref=f6e154] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+      - generic [ref=f6e155]:
+        - heading "Firma & Bölgeler" [level=3] [ref=f6e156]
+        - link "Beylikdüzü Catering" [ref=f6e157] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Menüler ve fiyatlar" [ref=f6e158] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Hakkımızda" [ref=f6e159] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Mutfaktan yazılar" [ref=f6e160] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=f6e161] [cursor=pointer]:
+          - /url: /iletisim/
+      - generic [ref=f6e162]:
+        - heading "İletişim" [level=3] [ref=f6e163]
+        - paragraph [ref=f6e164]: 0555 555 55 55
+        - paragraph [ref=f6e165]: teklif@sofracatering.com
+        - paragraph [ref=f6e166]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12"
+        - paragraph [ref=f6e167]: İstanbul
+    - generic [ref=f6e168]:
+      - generic [ref=f6e169]: © 2026 Sofra Catering
+      - generic [ref=f6e170]: Beylikdüzü & İstanbul Catering · KVKK aydınlatma metni
+  - link "WhatsApp ile yazın" [ref=f6e171] [cursor=pointer]:
+    - /url: https://wa.me/905555555555
+  - button "Şablonu düzenle" [ref=f6e174] [cursor=pointer]
+  - generic [ref=f6e183]:
+    - generic [ref=f6e184]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f6e187]

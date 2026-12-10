@@ -1,0 +1,361 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]:
+          - text: Sofra
+          - emphasis [ref=e8]: Catering
+      - generic [ref=e9]:
+        - link "Biz" [ref=e10] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Kurumsal" [ref=e11] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Davetler" [ref=e12] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+        - link "Menü ve fiyat" [ref=e13] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Beylikdüzü" [ref=e14] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Yazılar" [ref=e15] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=e16] [cursor=pointer]:
+          - /url: /iletisim/
+      - link "0555 555 55 55" [ref=e17] [cursor=pointer]:
+        - /url: "#teklif"
+      - link "Teklif al Teklif al" [ref=e18] [cursor=pointer]:
+        - /url: "#teklif"
+        - generic [ref=e19]:
+          - generic [ref=e20]: Teklif al
+          - text: Teklif al
+  - banner [ref=e24]:
+    - img "Okul ve öğrenci yurtları için hijyenik yemek servisi" [ref=e25]
+    - generic [ref=e27]:
+      - navigation "İçerik haritası" [ref=e28]:
+        - link "Ana sayfa" [ref=e30] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e31]:
+          - generic [aria-hidden] [ref=e32]: /
+          - generic [ref=e33]: Okul ve yurt yemeği
+      - heading "Okul ve yurtlara yaşa göre dengeli menü" [level=1] [ref=e34]
+      - paragraph [ref=e35]: Anaokulundan üniversite yurduna kadar her yaş grubunun gelişim ihtiyacına göre diyetisyen onaylı, katkısız ve taze yemekler.
+      - generic [ref=e36]:
+        - link "Fiyat isteyin Fiyat isteyin" [ref=e37] [cursor=pointer]:
+          - /url: "#teklif"
+          - generic [ref=e38]:
+            - generic [ref=e39]: Fiyat isteyin
+            - text: Fiyat isteyin
+        - link "Menü ve fiyatlar Menü ve fiyatlar" [ref=e43] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+          - generic [ref=e44]:
+            - generic [ref=e45]: Menü ve fiyatlar
+            - text: Menü ve fiyatlar
+  - main [ref=e46]:
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - heading "Velilerin ve okul yönetiminin içi rahat" [level=2] [ref=e50]
+        - paragraph [ref=e51]: Kızartma ve hazır sos kullanmadan, mevsim sebzeleri ve günlük taze etle pişirilen menülerimiz okul yemekhanelerinde hijyen kurallarına tam uygun şekilde servis edilir.
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - term [ref=e54]: Yaş grupları
+            - definition [ref=e55]: 3-6, 7-10, 11-14 ve 15+ yaş porsiyon
+          - generic [ref=e56]:
+            - term [ref=e57]: Denetim
+            - definition [ref=e58]: 2 diyetisyen + 1 gıda mühendisi
+          - generic [ref=e59]:
+            - term [ref=e60]: Belgeler
+            - definition [ref=e61]: ISO 22000, HACCP, TSE
+          - generic [ref=e62]:
+            - term [ref=e63]: Veli paylaşımı
+            - definition [ref=e64]: Aylık PDF menü + alerjen listesi
+        - generic [ref=e65]:
+          - link "Ücretsiz keşif ve teklif al Ücretsiz keşif ve teklif al" [ref=e66] [cursor=pointer]:
+            - /url: "#teklif"
+            - generic [ref=e67]:
+              - generic [ref=e68]: Ücretsiz keşif ve teklif al
+              - text: Ücretsiz keşif ve teklif al
+          - link "Beylikdüzü teslimat ağı Beylikdüzü teslimat ağı" [ref=e72] [cursor=pointer]:
+            - /url: /beylikduzu-catering/
+            - generic [ref=e73]:
+              - generic [ref=e74]: Beylikdüzü teslimat ağı
+              - text: Beylikdüzü teslimat ağı
+      - img "Okul ve öğrenci yurtları için hijyenik yemek servisi" [ref=e76]
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - heading "Eğitim kurumlarına özel yaklaşım" [level=2] [ref=e80]
+        - paragraph [ref=e82]: Sabah kahvaltısı, öğle yemeği ve ikindi kahvaltısı dahil tam gün eğitim veren kurumlara kesintisiz hizmet veriyoruz.
+      - generic [ref=e83]:
+        - article [ref=e84]:
+          - generic [ref=e85]: "1"
+          - heading "Anaokulu & kreş" [level=3] [ref=e86]
+          - paragraph [ref=e87]: Az tuzlu, baharatsız, çiğnemesi kolay ve çocukların sevdiği sunumlarla 3 öğün beslenme.
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - term [ref=e90]: Öğünler
+              - definition [ref=e91]: Kahvaltı, öğle, ikindi
+            - generic [ref=e92]:
+              - term [ref=e93]: Porsiyon
+              - definition [ref=e94]: Okul öncesi gramaj
+            - generic [ref=e95]:
+              - term [ref=e96]: Alerjen
+              - definition [ref=e97]: İsim etiketli tabak
+        - article [ref=e98]:
+          - generic [ref=e99]: "2"
+          - heading "İlkokul, ortaokul & lise" [level=3] [ref=e100]
+          - paragraph [ref=e101]: Büyüme çağındaki öğrenciler için yüksek proteinli, mevsim meyveli ve ev yapımı tatlılı öğle menüleri.
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - term [ref=e104]: Kapasite
+              - definition [ref=e105]: 50 – 2.500 öğrenci
+            - generic [ref=e106]:
+              - term [ref=e107]: Servis
+              - definition [ref=e108]: Taşımalı veya yerinde
+            - generic [ref=e109]:
+              - term [ref=e110]: Onay
+              - definition [ref=e111]: Diyetisyen & okul komisyonu
+        - article [ref=e112]:
+          - generic [ref=e113]: "3"
+          - heading "Öğrenci yurtları" [level=3] [ref=e114]
+          - paragraph [ref=e115]: Haftanın 7 günü kahvaltı ve akşam yemeği dahil, bütçe dostu ve doyurucu yurt menüleri.
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - term [ref=e118]: Günler
+              - definition [ref=e119]: Haftanın 7 günü
+            - generic [ref=e120]:
+              - term [ref=e121]: Çeşit
+              - definition [ref=e122]: 4 kap akşam + kahvaltı
+            - generic [ref=e123]:
+              - term [ref=e124]: Sözleşme
+              - definition [ref=e125]: Dönemlik veya yıllık
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - heading "Örnek menü paketleri" [level=2] [ref=e129]
+        - generic [ref=e130]:
+          - paragraph [ref=e131]: Kişi başı fiyatlara KDV dahil değildir. Kişi sayısına göre adet indirimi ve canlı hesaplama için fiyat hesaplayıcıyı kullanabilirsiniz.
+          - link "Fiyat hesaplayıcıya git Fiyat hesaplayıcıya git" [ref=e132] [cursor=pointer]:
+            - /url: /menuler-ve-fiyatlar/#hesap
+            - generic [ref=e133]:
+              - generic [ref=e134]: Fiyat hesaplayıcıya git
+              - text: Fiyat hesaplayıcıya git
+      - generic [ref=e138]:
+        - generic [ref=e139]:
+          - heading "Ekonomik tabldot" [level=3] [ref=e140]
+          - paragraph [ref=e141]: Fabrika ve şantiyeler için doyurucu dört kap.
+          - generic [ref=e142]:
+            - generic [ref=e143]: 185 ₺
+            - generic [ref=e144]: / kişi başı
+          - list [ref=e145]:
+            - listitem [ref=e146]: – Çorba, ana yemek, pilav ya da makarna
+            - listitem [ref=e147]: – Salata ya da tatlı (sırayla)
+            - listitem [ref=e148]: – Sınırsız ekmek ve ayran
+            - listitem [ref=e149]: – Taşımalı servis
+          - link "Teklif iste Teklif iste" [ref=e150] [cursor=pointer]:
+            - /url: "#teklif"
+            - generic [ref=e151]:
+              - generic [ref=e152]: Teklif iste
+              - text: Teklif iste
+        - generic [ref=e156]:
+          - generic [ref=e157]: En çok tercih edilen
+          - heading "Standart tabldot" [level=3] [ref=e158]
+          - paragraph [ref=e159]: Ofisler için her hafta değişen dengeli menü.
+          - generic [ref=e160]:
+            - generic [ref=e161]: 245 ₺
+            - generic [ref=e162]: / kişi başı
+          - list [ref=e163]:
+            - listitem [ref=e164]: – Çorba ve iki ana yemek seçeneği
+            - listitem [ref=e165]: – Zeytinyağlı ve salata bar
+            - listitem [ref=e166]: – Tatlı ya da meyve
+            - listitem [ref=e167]: – Yerinde servis personeli
+          - link "Teklif iste Teklif iste" [ref=e168] [cursor=pointer]:
+            - /url: "#teklif"
+            - generic [ref=e169]:
+              - generic [ref=e170]: Teklif iste
+              - text: Teklif iste
+        - generic [ref=e174]:
+          - heading "Yönetici menüsü" [level=3] [ref=e175]
+          - paragraph [ref=e176]: Toplantı salonu ve misafir yemekleri.
+          - generic [ref=e177]:
+            - generic [ref=e178]: 390 ₺
+            - generic [ref=e179]: / kişi başı
+          - list [ref=e180]:
+            - listitem [ref=e181]: – Başlangıç, ana yemek, tatlı
+            - listitem [ref=e182]: – Izgara ve balık seçenekleri
+            - listitem [ref=e183]: – Porselen ve cam servis
+            - listitem [ref=e184]: – Garson eşliğinde
+          - link "Teklif iste Teklif iste" [ref=e185] [cursor=pointer]:
+            - /url: "#teklif"
+            - generic [ref=e186]:
+              - generic [ref=e187]: Teklif iste
+              - text: Teklif iste
+    - generic [ref=e192]:
+      - generic [ref=e193]:
+        - heading "Belgelerimiz ve standartlar" [level=2] [ref=e194]
+        - paragraph [ref=e195]: Tüm üretim merkez mutfağımızda gıda mühendisi ve diyetisyen denetiminde gerçekleşir.
+        - generic [ref=e196]:
+          - generic [ref=e197]:
+            - generic [ref=e198]: ISO 22000
+            - generic [ref=e199]: Gıda güvenliği
+          - generic [ref=e200]:
+            - generic [ref=e201]: ISO 9001
+            - generic [ref=e202]: Kalite yönetimi
+          - generic [ref=e203]:
+            - generic [ref=e204]: HACCP
+            - generic [ref=e205]: Kritik kontrol noktaları
+          - generic [ref=e206]:
+            - generic [ref=e207]: TSE Hizmet Yeterlilik
+            - generic [ref=e208]: Toplu yemek
+          - generic [ref=e209]:
+            - generic [ref=e210]: 72 Saat Şahit Numune
+            - generic [ref=e211]: Her partiden kayıt
+      - generic [ref=e212]:
+        - heading "Sık sorulan sorular" [level=2] [ref=e213]
+        - generic [ref=e214]:
+          - group [ref=e215]:
+            - generic "Menüler MEB ve Sağlık Bakanlığı kriterlerine uygun mu?" [ref=e216] [cursor=pointer]
+            - paragraph [ref=e217]: Evet. Tüm okul menülerimiz yaş grubuna göre kalori ve protein dengesi gözetilerek diyetisyenimiz tarafından hazırlanır, işlenmiş gıda içermez.
+          - group [ref=e218]:
+            - generic "Veliler aylık yemek listesini önceden görebiliyor mu?" [ref=e219] [cursor=pointer]
+          - group [ref=e220]:
+            - generic "Alerjisi olan öğrenciler için nasıl bir önlem alıyorsunuz?" [ref=e221] [cursor=pointer]
+    - generic [ref=e223]:
+      - generic [ref=e224]:
+        - heading "Diğer catering hizmetlerimiz" [level=2] [ref=e225]
+        - paragraph [ref=e227]: İhtiyacınıza göre diğer yemek ve organizasyon çözümlerimizi inceleyin.
+      - generic [ref=e228]:
+        - link "Kurumsal günlük yemek Fabrika, ofis ve plazalar" [ref=e229] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+          - generic [ref=e230]:
+            - generic [ref=e231]: Kurumsal günlük yemek
+            - text: Fabrika, ofis ve plazalar
+          - generic [aria-hidden] [ref=e232]: →
+        - link "Düğün ve davet catering Düğün, nişan ve kokteyl" [ref=e233] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+          - generic [ref=e234]:
+            - generic [ref=e235]: Düğün ve davet catering
+            - text: Düğün, nişan ve kokteyl
+          - generic [aria-hidden] [ref=e236]: →
+        - link "Hastane diyet yemeği Etiketli hasta ve personel tepsisi" [ref=e237] [cursor=pointer]:
+          - /url: /hastane-diyet-yemegi/
+          - generic [ref=e238]:
+            - generic [ref=e239]: Hastane diyet yemeği
+            - text: Etiketli hasta ve personel tepsisi
+          - generic [aria-hidden] [ref=e240]: →
+        - link "Şantiye ve saha yemeği Termobox sıcak teslimat" [ref=e241] [cursor=pointer]:
+          - /url: /santiye-yemegi/
+          - generic [ref=e242]:
+            - generic [ref=e243]: Şantiye ve saha yemeği
+            - text: Termobox sıcak teslimat
+          - generic [aria-hidden] [ref=e244]: →
+        - link "Beylikdüzü Catering OSB ve tüm mahallelere 15 dk" [ref=e245] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+          - generic [ref=e246]:
+            - generic [ref=e247]: Beylikdüzü Catering
+            - text: OSB ve tüm mahallelere 15 dk
+          - generic [aria-hidden] [ref=e248]: →
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - heading "Kişi sayısını yazın, fiyatı yarın öğlene kadar gönderelim" [level=2] [ref=e253]
+        - paragraph [ref=e254]: Formu doldurduktan sonra proje sorumlumuz sizi arar. Acelesi olan doğrudan arayabilir ya da WhatsApp'tan yazabilir.
+        - generic [ref=e255]:
+          - generic [ref=e256]:
+            - generic [ref=e257]: Telefon
+            - generic [ref=e258]: 0555 555 55 55
+          - generic [ref=e259]:
+            - generic [ref=e260]: E-posta
+            - generic [ref=e261]: teklif@sofracatering.com
+          - generic [ref=e262]:
+            - generic [ref=e263]: Mutfak
+            - generic [ref=e264]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12, İstanbul"
+          - generic [ref=e265]:
+            - generic [ref=e266]: Saatler
+            - generic [ref=e267]: Pazartesi – Cumartesi, 08.00 – 19.00
+      - generic [ref=e268]:
+        - generic [ref=e269]:
+          - generic [ref=e270]: Ad soyad *
+          - textbox "Ad soyad *" [ref=e271]
+        - generic [ref=e272]:
+          - generic [ref=e273]: Firma / kurum
+          - textbox "Firma / kurum" [ref=e274]
+        - generic [ref=e275]:
+          - generic [ref=e276]: Telefon *
+          - textbox "Telefon *" [ref=e277]:
+            - /placeholder: 05xx xxx xx xx
+        - generic [ref=e278]:
+          - generic [ref=e279]: E-posta
+          - textbox "E-posta" [ref=e280]
+        - generic [ref=e281]:
+          - generic [ref=e282]: Hizmet *
+          - combobox "Hizmet *" [ref=e283]:
+            - option "Seçin"
+            - option "Kurumsal günlük yemek"
+            - option "Düğün / nişan"
+            - option "Toplantı / kokteyl"
+            - option "Okul / yurt yemeği" [selected]
+            - option "Hastane / diyet menü"
+            - option "Şantiye / saha yemeği"
+            - option "Diğer"
+        - generic [ref=e284]:
+          - generic [ref=e285]: Başlangıç ya da etkinlik tarihi *
+          - textbox "Başlangıç ya da etkinlik tarihi *" [ref=e286]
+        - generic [ref=e287]:
+          - generic [ref=e288]: Kişi sayısı *
+          - spinbutton "Kişi sayısı *" [ref=e289]: "150"
+        - generic [ref=e290]:
+          - generic [ref=e291]: Paket
+          - combobox "Paket" [ref=e292]:
+            - option "Henüz karar vermedim" [selected]
+        - generic [ref=e293]:
+          - generic [ref=e294]: Notlar
+          - textbox "Notlar" [ref=e295]:
+            - /placeholder: Yer, saat, alerjiler, özel istekler
+        - button "Teklif iste Teklif iste" [ref=e297] [cursor=pointer]:
+          - generic [ref=e298]:
+            - generic [ref=e299]: Teklif iste
+            - text: Teklif iste
+  - contentinfo [ref=e303]:
+    - generic [ref=e304]:
+      - generic [ref=e305]:
+        - link [ref=e306] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e309]:
+            - text: Sofra
+            - emphasis [ref=e310]: Catering
+        - paragraph [ref=e311]: Fabrika, okul, hastane, şantiye ve davetler için günlük taze yemek.
+      - generic [ref=e312]:
+        - heading "Hizmetler" [level=3] [ref=e313]
+        - link "Kurumsal yemek" [ref=e314] [cursor=pointer]:
+          - /url: /kurumsal-yemek/
+        - link "Okul ve yurt yemeği" [ref=e315] [cursor=pointer]:
+          - /url: /okul-ve-yurt-yemegi/
+        - link "Hastane diyet yemeği" [ref=e316] [cursor=pointer]:
+          - /url: /hastane-diyet-yemegi/
+        - link "Şantiye yemeği" [ref=e317] [cursor=pointer]:
+          - /url: /santiye-yemegi/
+        - link "Düğün ve davetler" [ref=e318] [cursor=pointer]:
+          - /url: /dugun-ve-davet-catering/
+      - generic [ref=e319]:
+        - heading "Firma & Bölgeler" [level=3] [ref=e320]
+        - link "Beylikdüzü Catering" [ref=e321] [cursor=pointer]:
+          - /url: /beylikduzu-catering/
+        - link "Menüler ve fiyatlar" [ref=e322] [cursor=pointer]:
+          - /url: /menuler-ve-fiyatlar/
+        - link "Hakkımızda" [ref=e323] [cursor=pointer]:
+          - /url: /hakkimizda/
+        - link "Mutfaktan yazılar" [ref=e324] [cursor=pointer]:
+          - /url: /blog/
+        - link "İletişim" [ref=e325] [cursor=pointer]:
+          - /url: /iletisim/
+      - generic [ref=e326]:
+        - heading "İletişim" [level=3] [ref=e327]
+        - paragraph [ref=e328]: 0555 555 55 55
+        - paragraph [ref=e329]: teklif@sofracatering.com
+        - paragraph [ref=e330]: "Beylikdüzü Organize Sanayi Bölgesi, 4. Cadde No: 12"
+        - paragraph [ref=e331]: İstanbul
+    - generic [ref=e332]:
+      - generic [ref=e333]: © 2026 Sofra Catering
+      - generic [ref=e334]: Beylikdüzü & İstanbul Catering · KVKK aydınlatma metni
+  - link "WhatsApp ile yazın" [ref=e335] [cursor=pointer]:
+    - /url: https://wa.me/905555555555
+  - button "Şablonu düzenle" [ref=e338] [cursor=pointer]
+  - text: Varsayılana dön
+  - alert [ref=e345]
